@@ -1,4 +1,4 @@
-CREATE VIEW appointment_summary AS
+CREATE OR REPLACE VIEW appointment_summary AS
 SELECT
     appointment_id,
     appointment_date,
@@ -8,7 +8,7 @@ SELECT
     dentist_id
 FROM Appointment;
 
-CREATE VIEW payment_summary AS
+CREATE OR REPLACE VIEW payment_summary AS
 SELECT 
     payment_id,
     payment_date,
